@@ -13,7 +13,7 @@ const products = [
         duration: 120,
         durationLabel: "120+ min.",
         language: "Engelsk",
-        image: "https://placehold.co/300x200?text=Poker"
+        image: "img/poker.png"
     },
     {
         id: 2,
@@ -27,7 +27,7 @@ const products = [
         duration: 90,
         durationLabel: "90 min.",
         language: "Dansk, engelsk",
-        image: "https://placehold.co/300x200?text=Catan"
+        image: "img/catan.png"
     },
     {
         id: 3,
@@ -41,7 +41,7 @@ const products = [
         duration: 120,
         durationLabel: "120+ min.",
         language: "Dansk, engelsk",
-        image: "https://placehold.co/300x200?text=Risk"
+        image: "img/risk.png"
     },
     {
         id: 4,
@@ -55,7 +55,7 @@ const products = [
         duration: 30,
         durationLabel: "30 min.",
         language: "Engelsk, dansk",
-        image: "https://placehold.co/300x200?text=Ludo"
+        image: "img/ludo.png"
     },
     {
         id: 5,
@@ -69,7 +69,7 @@ const products = [
         duration: 60,
         durationLabel: "60 min.",
         language: "Dansk",
-        image: "https://placehold.co/300x200?text=Bezzerwizzer"
+        image: "img/bezzerwizzer.png"
     },
     {
         id: 6,
@@ -83,7 +83,7 @@ const products = [
         duration: 30,
         durationLabel: "30 min.",
         language: "Engelsk",
-        image: "https://placehold.co/300x200?text=Cards+Against+Humanity"
+        image: "img/cards_against_humanity.png"
     },
     {
         id: 7,
@@ -97,7 +97,7 @@ const products = [
         duration: 30,
         durationLabel: "30 min.",
         language: "Engelsk, dansk",
-        image: "https://placehold.co/300x200?text=Uno"
+        image: "img/uno.png"
     },
     {
         id: 8,
@@ -111,7 +111,7 @@ const products = [
         duration: 30,
         durationLabel: "30 min.",
         language: "Dansk, engelsk",
-        image: "https://placehold.co/300x200?text=Kalaha"
+        image: "img/kalaha.png"
     },
     {
         id: 9,
@@ -125,7 +125,7 @@ const products = [
         duration: 30,
         durationLabel: "30 min.",
         language: "Engelsk",
-        image: "https://placehold.co/300x200?text=Skak"
+        image: "img/skak.png"
     },
     {
         id: 10,
@@ -139,7 +139,7 @@ const products = [
         duration: 10,
         durationLabel: "10+ min.",
         language: "Dansk og engelsk",
-        image: "https://placehold.co/300x200?text=500"
+        image: "img/500.png"
     },
     {
         id: 11,
@@ -153,7 +153,7 @@ const products = [
         duration: 30,
         durationLabel: "30+ min.",
         language: "Dansk og engelsk",
-        image: "https://placehold.co/300x200?text=Monopoly"
+        image: "img/monopoly.png"
     },
     {
         id: 12,
@@ -167,6 +167,6 @@ const products = [
         duration: 10,
         durationLabel: "10+ min.",
         language: "Dansk",
-        image: "https://placehold.co/300x200?text=Hitster"
+        image: "img/hitster.png"
     }
 ];
