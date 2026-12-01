@@ -41,7 +41,7 @@ const products = [
         duration: 120,
         durationLabel: "120+ min.",
         language: "Dansk, engelsk",
-        image: "img/risk.png"
+        image: "img/risk.svg"
     },
     {
         id: 4,
@@ -55,7 +55,7 @@ const products = [
         duration: 30,
         durationLabel: "30 min.",
         language: "Engelsk, dansk",
-        image: "img/ludo.png"
+        image: "img/ludo.svg"
     },
     {
         id: 5,
@@ -69,7 +69,7 @@ const products = [
         duration: 60,
         durationLabel: "60 min.",
         language: "Dansk",
-        image: "img/bezzerwizzer.png"
+        image: "img/bezzerwizzer.svg"
     },
     {
         id: 6,
@@ -83,7 +83,7 @@ const products = [
         duration: 30,
         durationLabel: "30 min.",
         language: "Engelsk",
-        image: "img/cards_against_humanity.png"
+        image: "img/cards.svg"
     },
     {
         id: 7,
@@ -97,7 +97,7 @@ const products = [
         duration: 30,
         durationLabel: "30 min.",
         language: "Engelsk, dansk",
-        image: "img/uno.png"
+        image: "img/uno.svg"
     },
     {
         id: 8,
@@ -111,7 +111,7 @@ const products = [
         duration: 30,
         durationLabel: "30 min.",
         language: "Dansk, engelsk",
-        image: "img/kalaha.png"
+        image: "img/kalaha.svg"
     },
     {
         id: 9,
@@ -139,7 +139,7 @@ const products = [
         duration: 10,
         durationLabel: "10+ min.",
         language: "Dansk og engelsk",
-        image: "img/500.png"
+        image: "img/500.svg"
     },
     {
         id: 11,
@@ -153,7 +153,7 @@ const products = [
         duration: 30,
         durationLabel: "30+ min.",
         language: "Dansk og engelsk",
-        image: "img/monopoly.png"
+        image: "img/monopoly.svg"
     },
     {
         id: 12,
@@ -167,6 +167,6 @@ const products = [
         duration: 10,
         durationLabel: "10+ min.",
         language: "Dansk",
-        image: "img/hitster.png"
+        image: "img/hitster.svg"
     }
 ];
