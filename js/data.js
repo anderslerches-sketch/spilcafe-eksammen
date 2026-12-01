@@ -13,7 +13,7 @@ const products = [
         duration: 120,
         durationLabel: "120+ min.",
         language: "Engelsk",
-        image: "img/poker.png"
+        image: "img/poker.svg"
     },
     {
         id: 2,
@@ -27,7 +27,7 @@ const products = [
         duration: 90,
         durationLabel: "90 min.",
         language: "Dansk, engelsk",
-        image: "img/catan.png"
+        image: "img/catan.svg"
     },
     {
         id: 3,
@@ -125,7 +125,7 @@ const products = [
         duration: 30,
         durationLabel: "30 min.",
         language: "Engelsk",
-        image: "img/skak.png"
+        image: "img/skak.svg"
     },
     {
         id: 10,
