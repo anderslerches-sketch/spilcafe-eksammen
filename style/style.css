@@ -254,6 +254,14 @@ header h1 {
     font-size: 1.1rem;
 }
 
+/* SØGNING OG FILTRE - STICKY */
+.search-container {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--light-gray);
+    padding: 15px;
+}
 
 /* CHECKBOX OG KATEGORIER*/
 
