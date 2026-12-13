@@ -555,7 +555,6 @@ header h1 {
 }
 
 
-
 /* Nederste højre hjørne */
 
 .icon-bottom {
@@ -614,6 +613,8 @@ header h1 {
     padding: 10px 15px;
 
     border-radius: 35px;
+    border: 2px solid black;
+
 }
 
 .category-icon {
@@ -648,6 +649,7 @@ header h1 {
 
     font-weight: 600;
     font-size: 1.2rem;
+    border: 2px solid black;
 }
 
 .product-button:hover {
